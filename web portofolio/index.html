@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dyas Aulia Darmawan | Web Developer</title>
+<meta name="description" content="Portofolio Dyas Aulia Darmawan, lulusan Pendidikan Teknik Informatika dan Komputer UNNES. Pembuat plugin Moodle penilaian esai berbasis LLM.">
+<meta property="og:title" content="Dyas Aulia Darmawan | Web Developer">
+<meta property="og:description" content="Plugin Moodle untuk penilaian esai otomatis berbasis LLM, dengan keputusan akhir di tangan guru.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161922'/%3E%3Ctext x='32' y='44' font-size='34' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%232F6BFF'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#atas">Dyas<span>.</span></a>
+    <nav aria-label="Utama">
+      <button class="menu" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#studi-kasus">Studi kasus</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="konten">
+<section class="hero" id="atas">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>Dyas Aulia Darmawan, web developer.</h1>
+      <p class="lead">Proyek terakhir saya plugin Moodle untuk penilaian esai berbasis LLM, dengan QWK 0,8789 terhadap nilai guru.</p>
+      <div class="row">
+        <a class="btn btn-primary" href="#studi-kasus">Lihat studi kasus</a>
+        <a class="btn btn-second" href="cv-dyas-aulia-darmawan.pdf" download>Unduh CV</a>
+      </div>
+      <a class="scroll" href="#studi-kasus" aria-label="Ke studi kasus">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+      </a>
+    </div>
+    <div class="hero-media">
+      <img src="E:\web portofolio\asset\WhatsApp Image 2026-06-18 at 09.59.33.png" width="640" height="853" alt="Foto Dyas Aulia Darmawan mengenakan jas hitam dan kemeja putih">
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="studi-kasus">
+  <div class="wrap">
+    <div class="intro reveal">
+      <p class="label">Studi kasus · skripsi</p>
+      <h2>Penilaian esai otomatis di Moodle</h2>
+      <p class="lead">Menilai esai itu memakan waktu. Untuk skripsi, saya membuat plugin Moodle yang meminta Google Gemini 2.5 Flash menilai jawaban esai siswa berdasarkan rubrik dari guru. Skor dari AI tidak langsung jadi nilai akhir: gurunya yang menyetujui atau menggantinya.</p>
+      <p class="tags">PHP · plugin lokal Moodle · Google Gemini 2.5 Flash API · zero-shot prompting · evaluasi dengan Python di Google Colab</p>
+    </div>
+
+    <div class="step reveal">
+      <div class="txt">
+        <span class="num">01</span>
+        <h3>Guru menyusun rubrik</h3>
+        <p>Ada lima aspek dengan total 30 poin: relevansi isi, kelengkapan konsep, kesesuaian konteks, bahasa dan struktur kalimat, serta ejaan dan tanda baca. Bobotnya bisa diatur guru per soal.</p>
+      </div>
+      <figure>
+        <img src="E:\web portofolio\asset\Screenshot 2026-05-22 203118.png" width="1100" height="590" loading="lazy" alt="Tabel pengaturan lima aspek penilaian beserta bobot poinnya di Moodle">
+        <figcaption>Pengaturan rubrik dari soal uji coba.</figcaption>
+      </figure>
+    </div>
+
+    <div class="step reveal">
+      <div class="txt">
+        <span class="num">02</span>
+        <h3>AI menilai dan memberi umpan balik</h3>
+        <p>Gemini membaca jawaban siswa, memberi skor per aspek, lalu menulis umpan balik dalam bahasa Indonesia.</p>
+      </div>
+      <figure>
+        <img src="E:\web portofolio\asset\Screenshot 2026-05-22 202932.png">
+        <figcaption>Contoh nilai dan umpan balik, diambil dari soal uji coba yang berbeda dari rubrik di atas.</figcaption>
+      </figure>
+    </div>
+
+    <div class="step reveal">
+      <div class="txt">
+        <span class="num">03</span>
+        <h3>Guru memutuskan</h3>
+        <p>Skor dari AI berstatus <em>pending</em> sampai guru menekan setujui atau menimpanya dengan nilai sendiri. Saya memilih cara ini karena AI bisa salah, dan ini menyangkut nilai siswa.</p>
+      </div>
+      <figure>
+        <img src="E:\web portofolio\asset\Screenshot 2026-06-16 224101.png" width="1100" height="346" loading="lazy" alt="Kartu review guru berstatus pending dengan tombol Approve Grade dan Override Grade">
+        <figcaption>Nama siswa fiktif. Baris nilai AI tidak ditampilkan pada potongan ini.</figcaption>
+      </figure>
+    </div>
+
+    <div class="reveal">
+      <h3>Hasilnya</h3>
+      <p class="result-lead">Saya membandingkan nilai dari sistem dengan nilai guru (median dari tiga guru) pada 145 jawaban esai dari 29 siswa.</p>
+      <div class="stats">
+        <div class="stat"><b>0,8789</b><span>QWK</span></div>
+        <div class="stat"><b>3,338</b><span>MAE, skala 0 sampai 30</span></div>
+        <div class="stat"><b>4,314</b><span>RMSE, skala 0 sampai 30</span></div>
+      </div>
+      <p>MAE dan RMSE dihitung dari nilai yang sudah dibulatkan. QWK mengukur seberapa searah nilai sistem dengan nilai guru (1 berarti sama persis). Jadi arah dan urutan nilainya cukup cocok dengan guru, tapi rata-rata nilai sistem masih meleset sekitar 3 poin dari skala 30. Itu alasan keputusan akhir tetap di guru.</p>
+      <div class="note">
+        <p class="label">Yang perlu diketahui</p>
+        <ul>
+          <li>Datanya dari satu sekolah dan 29 siswa, jadi belum bisa dibilang berlaku untuk kelas atau mata pelajaran lain.</li>
+          <li>Rubrik saya revisi setelah melihat hasil percobaan pertama (QWK naik dari 0,616 menjadi 0,879). Angka akhir ini bukan hasil uji murni dengan rubrik yang sudah dikunci dari awal.</li>
+        </ul>
+      </div>
+      <a class="act" href="https://github.com/DyasDarmawan010304/Moodle-X-AEG" rel="noopener">Lihat kode di GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<section id="proyek">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="label">Proyek lain</p>
+      <h2>Yang lebih kecil, dan yang masih belajar</h2>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <h3>Class Finder</h3>
+        <p class="tags">Proyek kelompok · Nov 2023 sampai Feb 2024</p>
+        <p>Aplikasi web untuk membantu mahasiswa menemukan kelas kosong saat jadwal berubah. Saya co-developer dan mengerjakan tampilan (front-end) halaman login, bukan logika login-nya.</p>
+        <p class="tags">PHP · HTML · CSS · JavaScript</p>
+        <a class="act" href="https://github.com/umamkhoirul783/classfinder" rel="noopener">Buka di GitHub →</a>
+      </article>
+      <article class="card reveal">
+        <h3>Latihan Laravel</h3>
+        <p class="tags">Masih belajar</p>
+        <p>Repo tempat saya berlatih Laravel dari dasar. Belum ada produk jadi di sini, isinya latihan.</p>
+        <a class="act" href="https://github.com/DyasDarmawan010304/Latihan-Laravel" rel="noopener">Buka di GitHub →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="keahlian">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="label">Keahlian</p>
+      <h2>Apa yang saya kuasai, dan seberapa dalam</h2>
+    </div>
+    <div class="scrollx reveal">
+      <table>
+        <thead><tr><th scope="col">Keahlian</th><th scope="col">Level</th><th scope="col">Bukti</th></tr></thead>
+        <tbody>
+          <tr><td>PHP</td><td>Menengah</td><td>Plugin Moodle AEG</td></tr>
+          <tr><td>Google Gemini API dan prompt engineering</td><td>Menengah</td><td>Plugin Moodle AEG</td></tr>
+          <tr><td>MySQL</td><td>Menengah</td><td>Mata kuliah Basis Data</td></tr>
+          <tr><td>HTML dan CSS</td><td>Menengah</td><td>Class Finder, halaman ini</td></tr>
+          <tr><td>Git</td><td>Menengah</td><td>Repo di GitHub</td></tr>
+          <tr><td>REST API, WordPress, Laravel, Python, JavaScript</td><td>Dasar</td><td>Latihan Laravel, evaluasi AEG dengan Python</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="selain-coding">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="label">Selain coding</p>
+      <h2>Sisi infrastruktur</h2>
+      <p class="section-copy">Saya juga terbiasa dengan sisi infrastruktur: konfigurasi router dan switch (MikroTik dan Cisco), memasang mesin virtual Debian di mata kuliah manajemen jaringan, dan Excel (VLOOKUP, pivot table, grafik). Saat PPL di SMA Negeri 5 Semarang, saya membantu menyiapkan lab komputer untuk ujian TKA, dari crimping kabel sampai setup komputer.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="tentang">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="label">Tentang</p>
+      <h2>Sedikit tentang saya</h2>
+      <p class="section-copy">Saya lulusan S1 Pendidikan Teknik Informatika dan Komputer Universitas Negeri Semarang (Juni 2026, IPK 3,74). Skripsi saya jadi plugin Moodle untuk penilaian esai berbasis LLM. Sekarang saya belajar Laravel supaya bisa membangun aplikasi web yang lebih lengkap, dan sedang mencari pekerjaan di bidang IT.</p>
+      <p>Bahasa: Indonesia dan Jawa (native), Inggris B2 (ToPEL 517). Saya juga menyelesaikan kursus AI dari Anthropic, OpenAI, dan Huawei ICT Academy.</p>
+    </div>
+  </div>
+</section>
+
+<section id="kontak">
+  <div class="wrap reveal">
+    <p class="label">Kontak</p>
+    <h2>Mau ngobrol atau butuh CV saya?</h2>
+    <div class="row contact-actions">
+      <a class="btn btn-primary" href="mailto:wakyash44@gmail.com">Kirim Email</a>
+      <a class="btn btn-second" href="cv-dyas-aulia-darmawan.pdf" download>Unduh CV</a>
+    </div>
+    <p class="contact-links">
+      <a class="act" href="https://github.com/DyasDarmawan010304" rel="noopener">GitHub →</a>
+      <a class="act" href="https://www.linkedin.com/in/dyas-aulia-darmawan-aa6b5341b" rel="noopener">LinkedIn →</a>
+      <a class="act" href="https://wa.me/628822334905" rel="noopener">WhatsApp →</a>
+    </p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Dyas Aulia Darmawan</div>
+</footer>
+
+</body>
+</html>
